@@ -1,0 +1,1 @@
+# ngkaz-prog-diff-speed-01
